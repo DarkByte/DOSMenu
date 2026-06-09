@@ -1,0 +1,168 @@
+*Choose your destiny!
+Aladdin
+  Aladdin aladdin.exe
+
+Arkanoid
+  arkanoid ark.com
+
+BioMenace
+{
+  1. Dr. Mangle's Lab
+  BMenace bmenace1.exe
+  2. The Hidden Lab
+  BMenace bmenace2.exe
+  3. Master Cain
+  BMenace bmenace3.exe
+}
+
+Brix
+  brix brix1.exe
+
+Commander Keen
+{
+  1. Marooned on Mars
+  Keen1 keen1.exe
+  2. The Earth Explodes
+  Keen1 keen2.exe
+  3. Keen Must Die!
+  Keen3 keen3.exe
+  4. Secret of the Oracle
+  Keen4 keen4e.exe
+  5. Armageddon Machine
+  Keen5 keen5e.exe
+  6. Aliens Ate My Baby Sitter
+  Keen6 keen6c.exe
+  Keen Dreams
+  Keen7 kdreams.exe
+}
+
+Cool Spot
+  CoolSpot spot.exe
+Dangerous Dave
+  Dave dave.exe
+Doctor Brain
+  DrBrain brain.exe
+
+Duke Nukem
+{
+  1. Shrapnel City
+  Duke dn1.exe
+  2. Mission: Moonbase
+  Duke dn2.exe
+  3. Trapped in the Future
+  Duke dn3.exe
+  Duke Nukem 2
+  Duke2 nukem2.exe
+}
+
+Dyna Blaster
+  Dyna dyna.exe
+Earthworm Jim
+  EWJim ewj.exe
+Epic Pinball
+  Pinball pinball.exe
+Gods
+  gods gods.exe
+H2O
+  H2O h2o.exe
+Hocus Pocus
+  Hocus hocus.exe
+Jazz Jackrabbit
+  Jazz jazz.exe
+
+Jill of the Jungle
+{
+  1. Jill of the Jungle
+  Jill1 jill1.exe
+  2. Jill Goes Underground
+  Jill2 jill2.exe
+  3. Jill Saves the Prince
+  Jill3 jill3.exe
+}
+
+Lost Vikings
+  Vikings vikings.exe
+Lotus
+  Lotus lotus.exe
+
+Mario
+{
+  Mario & Luigi
+  Mario mario.exe
+  Mario (Chaos clone)
+  Mario2 mario.exe
+}
+
+Mortal Kombat
+{
+  Mortal Kombat 1
+  MK1 mk.exe
+  Mortal Kombat 2
+  MK2 mk2.exe
+}
+
+Need for Speed
+  NFS play.bat
+Pacman
+  Pacman pacpc.exe
+Pushover
+  Pushover pushover.exe
+
+Prince of Persia
+{
+  Prince of Persia
+  Prince prince.exe
+  Shadow and the Flame
+  Prince2 prince.exe
+}
+
+Skyroads
+{
+  Skyroads
+  Skyroads sky.exe
+  Xmas special
+  Skyroadx skyxmas.exe
+}
+
+SpaceJam
+  SpaceJam sj.exe
+Supaplex
+  Supaplex supaplex.exe
+Stone Age
+  StoneAge stone.bat
+The Amazing Spiderman
+  Spidey spidey.exe
+
+Titus Interactive
+{
+  Prehistorik 1
+    Prehist1 historik.exe
+  Prehistorik 2
+    Prehist2 pre2.exe
+  Titus the Fox
+    Titus runme.bat
+}
+
+The Incredible Machine
+{
+  The Incredible Machine 1
+  TIM1 tim.exe
+  The Incredible Machine 2
+  TIM2 tim2.exe
+}
+
+Tyrian
+  Tyrian tyrian.exe
+Volfied
+  Volfied volfied.exe
+
+Wolfenstein 3D
+{
+  Wolfenstein 3D
+  Wolf wolf3d.bat
+  Spear of Destiny
+  Wolf2 wolf3d.bat
+}
+
+XQuest
+  XQuest xquest.exe
