@@ -1,4 +1,5 @@
-*Choose your destiny!
+*What game would you like to play?
+=C:\Games
 Aladdin
   Aladdin aladdin.exe
 

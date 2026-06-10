@@ -34,7 +34,7 @@ var
   RLHasPushback: boolean;
   RLPushback: char;
   ItemsPerCol, MenuTop: Byte;
-  MenuTitle: String;
+  MenuTitle, MainPath: String;
 
   function GetDefaultDrive: byte; assembler;
   asm
@@ -225,6 +225,27 @@ var
       IsBatchFile := True;
   end;
 
+  function Trim(const S: string): string;
+  var
+    I, start, finish: byte;
+  begin
+    start := 0;
+    finish := 0;
+    for i := 1 to Length(S) do
+      if not (S[I] in [#0..#32]) then begin
+        start := I;
+        Break;
+      end;
+
+    for i := Length(S) downto 1 do
+      if not (S[I] in [#0..#32]) then begin
+        finish := I;
+        Break;
+      end;
+
+    Trim := Copy(S, start, finish - start + 1);
+  end;
+
   function ReadLineAnyEOL(var F: Text; var S: string): boolean;
   var
     C: char;
@@ -262,7 +283,25 @@ var
       Read(F, C);
     end;
 
+    S := Trim(S);
     ReadLineAnyEOL := True;
+  end;
+
+  function isMenuBehavior(line: String): boolean;
+  begin
+    isMenuBehavior := false;
+
+    if (Line[1] = '*') and (AppCount < 0) then begin
+      MenuTitle := Copy(Line, 2, 255);
+      isMenuBehavior := true;
+    end;
+
+    if (Line[1] = '=') and (AppCount < 0) then begin
+      MainPath := Copy(Line, 2, 255);
+      if MainPath[Length(MainPath)] <> '\' then
+        MainPath := MainPath + '\';
+      isMenuBehavior := true;
+    end;
   end;
 
   procedure LoadApps;
@@ -297,10 +336,8 @@ var
         Continue;
       end;
 
-      if (Line[1] = '*') and (AppCount < 0) then begin
-        MenuTitle := Copy(Line, 2, 255);
+      if isMenuBehavior(Line) then
         Continue;
-      end;
 
       if hasMain < 0 then begin
         Inc(AppCount);
@@ -383,7 +420,7 @@ var
     SetDefaultDrive(3);
 
     {$I-}
-    ChDir('C:\Games\' + App.Folder);
+    ChDir(MainPath + App.Folder);
     {$I+}
     if IOResult <> 0 then begin
       SetDefaultDrive(SaveDrive);
@@ -403,7 +440,7 @@ var
     SwapVectors;
     if App.IsBatch then begin
       GetDir(0, CurrentDir);
-      commandLine := 'C:\Games\' + App.Folder + '\' + App.ExeFile;
+      commandLine := MainPath + App.Folder + '\' + App.ExeFile;
       WriteLn('DOS drive: ', Chr(Ord('A') + GetDefaultDrive - 1), ':');
       WriteLn('DOS dir: ', CurrentDir);
       WriteLn('BATCH FILE: ' + commandLine);
@@ -462,6 +499,7 @@ begin
   InitTextMode;
 
   MenuTitle := 'Select your game';
+  MainPath := 'C:\Games\';
   LoadApps;
 
   visibleSubMenu := -1;
